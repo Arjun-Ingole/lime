@@ -1,0 +1,7 @@
+name: lime
+description: A starting point for Dart libraries or applications.
+version: 0.0.1
+repository: https://github.com/arjun-ingole/lime
+
+environment:
+  sdk: ^3.9.2
