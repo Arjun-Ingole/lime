@@ -1,7 +1,78 @@
-# https://dart.dev/guides/libraries/private-files
-# Created by `dart pub`
+# Files and directories created by pub
 .dart_tool/
+.packages
+build/
+pubspec.lock  # Remove this if you want to commit it for applications
 
-# Avoid committing pubspec.lock for library packages; see
-# https://dart.dev/guides/libraries/private-files#pubspeclock.
-pubspec.lock
+# Conventional directory for build outputs
+dist/
+
+# Omit committing pubspec.lock for library packages
+# https://dart.dev/guides/libraries/private-files#pubspeclock
+*.lock
+
+# Directory created by dartdoc
+doc/api/
+
+# dotenv environment variables file
+.env*
+
+# Test coverage
+coverage/
+.test_coverage.dart
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dart VM snapshots
+*.snapshot
+
+# Flutter/Dart build artifacts
+*.dill
+*.kernel
+*.so
+*.dylib
+*.dll
+
+# Debug symbols
+*.pdb
+
+# Log files
+*.log
+
+# Database files (for testing)
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Benchmark results
+benchmark/results/
+*.bench
+
+# Generated files (if you use code generation)
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# OS specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node modules (if you use any JS tooling)
+node_modules/
+
+# Example app specific (might want to keep some of these)
+example/.dart_tool/
+example/build/
+example/pubspec.lock
